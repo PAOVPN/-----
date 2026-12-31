@@ -15,6 +15,9 @@ enum class CategoryId(val storageKey: String) {
     SHOPPING("shopping"),
     TRANSPORT("transport"),
     EMERGENCY("emergency"),
+    BANKING("banking"),
+    HOUSING("housing"),
+    PHONE_DELIVERY("phone_delivery"),
 }
 
 @Immutable

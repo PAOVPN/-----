@@ -6,7 +6,7 @@ import com.example.data.model.PhraseItem
 
 object PhraseRepository {
 
-    val allPhrases: List<PhraseItem> = phrasesPartOne + phrasesPartTwo
+    val allPhrases: List<PhraseItem> = phrasesPartOne + phrasesPartTwo + phrasesPartThree
 
     val categories: List<PhraseCategory> = listOf(
         PhraseCategory(
@@ -50,6 +50,27 @@ object PhraseRepository {
             titleEn = "Emergency & Visa/Police",
             subtitleMy = "၁၉၁/၁၆၆၉၊ ပတ်စ်ပို့စ်၊ ဗီဇာနှင့် ၉၀ ရက်",
             phraseCount = allPhrases.count { it.categoryId == CategoryId.EMERGENCY },
+        ),
+        PhraseCategory(
+            id = CategoryId.BANKING,
+            titleMy = "ဘဏ်လုပ်ငန်းနှင့် ငွေလွှဲခြင်း",
+            titleEn = "Banking & Money Transfer",
+            subtitleMy = "ဘဏ်အကောင့်၊ ATM ကတ်၊ ငွေလွှဲနှင့် လက်ကျန်",
+            phraseCount = allPhrases.count { it.categoryId == CategoryId.BANKING },
+        ),
+        PhraseCategory(
+            id = CategoryId.HOUSING,
+            titleMy = "အိမ်ခန်းငှားခြင်းနှင့် နေထိုင်မှု",
+            titleEn = "Housing & Rent",
+            subtitleMy = "အခန်းခ၊ ရေ/မီတာခ၊ အဲယားကွန်းနှင့် ရေပိုက်",
+            phraseCount = allPhrases.count { it.categoryId == CategoryId.HOUSING },
+        ),
+        PhraseCategory(
+            id = CategoryId.PHONE_DELIVERY,
+            titleMy = "ဖုန်းဆိုင်နှင့် ပါဆယ်ပို့ဆောင်ရေး",
+            titleEn = "Phone, Internet & Delivery",
+            subtitleMy = "ဆင်းမ်ကတ်၊ အင်တာနက်၊ ဖုန်းဘေလ်နှင့် ပါဆယ်",
+            phraseCount = allPhrases.count { it.categoryId == CategoryId.PHONE_DELIVERY },
         ),
     )
 
