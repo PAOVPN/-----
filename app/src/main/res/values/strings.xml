@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">ထိုင်း-အင်္ဂလိပ် စကားပြော လမ်းညွှန်</string>
+    <string name="app_subtitle">Thai-English-Myanmar Phrasebook</string>
+    <string name="hero_title">နေ့စဉ်သုံး ထိုင်း-အင်္ဂလိပ်</string>
+    <string name="hero_subtitle">ထိုင်းနိုင်ငံရောက် မြန်မာများအတွက် စကားပြောလမ်းညွှန်</string>
+    <string name="hero_stat_label">%1$d စကားလုံး • %2$d အမျိုးအစား</string>
+
+    <string name="nav_home">ပင်မ</string>
+    <string name="nav_search">ရှာဖွေရန်</string>
+    <string name="nav_favorites">အကြိုက်ဆုံးများ</string>
+
+    <string name="search_hint">မြန်မာ / ထိုင်း / အင်္ဂလိပ် ရှာပါ…</string>
+    <string name="search_clear">ရှာဖွေမှု ရှင်းလင်းမည်</string>
+    <string name="search_empty_title">မတွေ့ရှိပါ</string>
+    <string name="search_empty_body">အခြား မြန်မာ၊ ထိုင်း သို့မဟုတ် အင်္ဂလိပ် စကားလုံးဖြင့် ပြန်လည်ရှာဖွေကြည့်ပါ။</string>
+
+    <string name="favorites_title">အကြိုက်ဆုံးများ</string>
+    <string name="favorites_subtitle">သိမ်းဆည်းထားသော စကားလုံးများ</string>
+    <string name="favorites_empty_title">သိမ်းဆည်းထားသော စကားလုံး မရှိသေးပါ</string>
+    <string name="favorites_empty_body">နေ့စဉ်သုံး စကားလုံးများ၏ နှလုံးသားပုံကို နှိပ်ပြီး ဤနေရာတွင် အလွယ်တကူ ပြန်ကြည့်နိုင်ပါသည်။</string>
+    <string name="favorites_browse_button">အမျိုးအစားများ ကြည့်ရှုမည်</string>
+
+    <string name="slow_speed_label">နှေးနှေး</string>
+    <string name="slow_speed_cd">အသံနှေးနှေးဖတ်ရန် ခလုတ်</string>
+    <string name="theme_toggle_cd">အလင်း/အမှောင် အရောင်ပြောင်းမည်</string>
+    <string name="back_cd">နောက်သို့ပြန်သွားမည်</string>
+    <string name="favorite_add_cd">အကြိုက်ဆုံးတွင် သိမ်းမည်</string>
+    <string name="favorite_remove_cd">အကြိုက်ဆုံးမှ ဖယ်ရှားမည်</string>
+    <string name="copy_cd">စကားလုံး ကူးယူမည်</string>
+    <string name="copied_snackbar">ကူးယူပြီးပါပြီ</string>
+
+    <string name="speak_thai">TH</string>
+    <string name="speak_english">EN</string>
+    <string name="speak_thai_cd">ထိုင်းအသံဖြင့် ဖတ်ပြမည်</string>
+    <string name="speak_english_cd">အင်္ဂလိပ်အသံဖြင့် ဖတ်ပြမည်</string>
+    <string name="tts_thai_missing">ထိုင်းအသံဒေတာ မရှိသေးပါ။ ဖုန်းဆက်တင်မှ Text-to-Speech (Thai) ကို ထည့်သွင်းပေးပါ။</string>
+    <string name="tts_english_missing">အင်္ဂလိပ်အသံဒေတာ မရှိသေးပါ။ ဖုန်းဆက်တင်မှ Text-to-Speech ကို စစ်ဆေးပေးပါ။</string>
+    <string name="tts_initializing">အသံစနစ် စတင်နေပါသည်…</string>
+
+    <string name="phrase_count_format">%1$d ခု</string>
+    <string name="categories_section_title">အမျိုးအစားများ</string>
+    <string name="categories_section_subtitle">အခြေအနေအလိုက် ရွေးချယ်လေ့လာပါ</string>
+    <string name="quick_tip_title">အသုံးပြုရန် အကြံပြုချက်</string>
+    <string name="quick_tip_body">အပေါ်ဘက်ရှိ "နှေးနှေး" ခလုတ်ကို ဖွင့်ထားပါက ထိုင်းနှင့် အင်္ဂလိပ် အသံထွက်များကို ပိုမိုရှင်းလင်းစွာ နားထောင်နိုင်ပါသည်။</string>
+    <string name="all_phrases_label">စကားလုံးအားလုံး</string>
+    <string name="pronunciation_label">အသံထွက်</string>
+</resources>

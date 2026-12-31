@@ -1,0 +1,6 @@
+{
+  "name": "ထိုင်း-အင်္ဂလိပ် စကားပြော လမ်းညွှန်",
+  "description": "Thai-English-Myanmar phrasebook with 72 practical daily phrases, dual Thai & English audio pronunciation, slow speed mode, favorites, and search for Myanmar people in Thailand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
